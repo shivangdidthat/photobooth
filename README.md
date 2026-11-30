@@ -1,6 +1,6 @@
 # Photobooth
 
-Takes four photos and turns them into a photo strip you can download or print.
+Takes four photos and turns them into a photo strip you can download or print🤩
 
 ## Run
 
